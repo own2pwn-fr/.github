@@ -7,74 +7,26 @@
 <br/>
 
 [![Website](https://img.shields.io/badge/own2pwn.fr-8b5cf6?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://own2pwn.fr)
-[![AI-native AppSec](https://img.shields.io/badge/SecAI-AI--native_AppSec-6d28d9?style=for-the-badge&logo=openai&logoColor=white)](https://own2pwn.fr/produits/ai-native-appsec)
-[![EASM](https://img.shields.io/badge/EASM-attack_surface-6d28d9?style=for-the-badge&logo=shieldsdotio&logoColor=white)](https://own2pwn.fr/produits/easm)
-[![Contact](https://img.shields.io/badge/contact@own2pwn.fr-26262e?style=for-the-badge&logo=protonmail&logoColor=a78bfa)](mailto:contact@own2pwn.fr)
+[![SecAI](https://img.shields.io/badge/SecAI-6d28d9?style=for-the-badge&logo=openai&logoColor=white)](https://own2pwn.fr/produits/ai-native-appsec)
+[![EASM](https://img.shields.io/badge/EASM-6d28d9?style=for-the-badge&logo=shieldsdotio&logoColor=white)](https://own2pwn.fr/produits/easm)
+[![Contact](https://img.shields.io/badge/contact-26262e?style=for-the-badge&logo=protonmail&logoColor=a78bfa)](mailto:contact@own2pwn.fr)
 
 </div>
 
-<h3 align="center">We pentest. Then we build the tooling that pentest was missing — and open-source the best of it.</h3>
+We run hands-on web pentests, operate two SaaS platforms (**EASM** for external attack
+surface, **SecAI** for AI-native application security), and open-source the tooling we end up
+building along the way. Led by an OSWE-certified consultant; every product starts from a real
+engagement.
 
-<p align="center">
-<code>own2pwn</code> is an offensive-security firm led by an <strong>OSWE-certified</strong> consultant. We deliver hands-on
-black-box and white-box web pentests, run two sovereign SaaS platforms — <strong>EASM</strong> (external attack
-surface management) and <strong>SecAI</strong> (AI-native application security) — and pour what we learn in the field back
-into <strong>open-source tools</strong> and <strong>security-LLM research</strong>.
-</p>
+## What we ship
 
-<div align="center">
-
-`offensive security` · `AI agents` · `EASM` · `SAST / DAST` · `Rust` · `Python` · `TypeScript`
-
-</div>
-
----
-
-## What we do
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 🧠 AI
-
-Security is becoming agentic — so we build the agents, and we study how to make them
-*actually* find bugs.
-
-- **SecAI** — AI-native AppSec: deterministic SAST + an LLM verifier with full taint
-  chains, AI DAST, and an autonomous pentest agent.
-- **burpwn** — the agent's Burp Suite: a programmatic intercepting proxy + sandbox.
-- **SecLLM research** — distilling human vulnerability-discovery methodology into an
-  agentic security LLM.
-
-</td>
-<td width="33%" valign="top">
-
-### 🛡️ Cyber
-
-Built by a pentester, for pentesting — every product starts from a real engagement.
-
-- **Web pentest** — black-box & white-box, OWASP / PTES, prioritized report + free retest.
-- **EASM** — discover every exposed asset (domains, IPs, certs, APIs), continuously
-  monitor, and let AI validate real exploitability.
-- **0-FP oracles** — detection that proves exploitability instead of guessing it.
-
-</td>
-<td width="33%" valign="top">
-
-### 🔓 Open Source
-
-The tools we wished existed during engagements — released for everyone.
-
-- **burpwn**, **pwn2report**, **oob-poc**, **secai-scan**.
-- Local-first, encrypted, readable code — no telemetry, no lock-in.
-- Permissive where we can, AGPL where it protects the commons.
-
-</td>
-</tr>
-</table>
-
----
+|  |  |
+|---|---|
+| **Pentest** | Black-box and white-box web engagements, OSWE-led. OWASP / PTES methodology, prioritized report, free retest. |
+| **EASM** | Continuous discovery of your external attack surface (domains, IPs, certificates, APIs), with exploitability validated by AI. |
+| **SecAI** | AI-native AppSec: deterministic SAST with an LLM verifier and full taint chains, AI DAST, and an autonomous pentest agent. |
+| **Open source** | The tooling our engagements kept needing. Local-first, no telemetry, readable code. |
+| **Research** | SecLLM: distilling how humans actually find vulnerabilities into an agentic security model. |
 
 ## Open source
 
@@ -96,13 +48,6 @@ The tools we wished existed during engagements — released for everyone.
 
 </div>
 
-> **burpwn** — a transparent intercepting proxy + execution sandbox for AI-driven web pentesting. Burp Suite, but for agents.
-> **secai-scan** — run SecAI's deterministic SAST + LLM verifier on every PR, with SARIF output for GitHub Code Scanning.
-> **pwn2report** — write pentest / code-audit / red-team reports locally; SQLCipher-encrypted, Typst-rendered PDFs.
-> **oob-poc** — a ~700-line out-of-band interaction server in Rust to catch blind SSRF / XSS / RCE.
-
----
-
 ## Built with
 
 <div align="center">
@@ -113,26 +58,11 @@ The tools we wished existed during engagements — released for everyone.
 ![React](https://img.shields.io/badge/React-1e1e24?style=for-the-badge&logo=react&logoColor=61dafb)
 ![Next.js](https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=nextdotjs&logoColor=fff)
 ![Tauri](https://img.shields.io/badge/Tauri-1e1e24?style=for-the-badge&logo=tauri&logoColor=ffc131)
-<br/>
-![LangGraph](https://img.shields.io/badge/LangGraph-1e1e24?style=for-the-badge&logo=langchain&logoColor=1c3c3c)
-![tree--sitter](https://img.shields.io/badge/tree--sitter-1e1e24?style=for-the-badge&logo=treehouse&logoColor=8b5cf6)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e1e24?style=for-the-badge&logo=postgresql&logoColor=4169e1)
 ![Docker](https://img.shields.io/badge/Docker-1e1e24?style=for-the-badge&logo=docker&logoColor=2496ed)
-![Typst](https://img.shields.io/badge/Typst-1e1e24?style=for-the-badge&logo=typst&logoColor=239dad)
 
 </div>
 
----
-
 <div align="center">
-
-### Work with us
-
-Need a web pentest, want to try **EASM** / **SecAI**, or have a technical question about our tools?
-
-[![Get in touch](https://img.shields.io/badge/Get_in_touch-8b5cf6?style=for-the-badge&logoColor=white)](https://own2pwn.fr/contact)
-[![Read the blog](https://img.shields.io/badge/Read_the_blog-26262e?style=for-the-badge&logo=hashnode&logoColor=a78bfa)](https://own2pwn.fr/articles)
-
-<sub><code>own2pwn</code> — offensive security, done in the open. Made in France 🇫🇷</sub>
-
+<sub>Need a pentest, or want to try EASM / SecAI? <a href="https://own2pwn.fr/contact">Get in touch</a>. Offensive security, done in the open.</sub>
 </div>
